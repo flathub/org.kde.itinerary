@@ -45,8 +45,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz",
-                    "sha256": "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb",
+                    "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                    "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 3686,
@@ -74,8 +74,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/google/libphonenumber/archive/refs/tags/v9.0.42.tar.gz",
-                    "sha256": "08cacf996f8d4a939bff5487bce6fbddb572acee358a44cb9031aa81d25cecd5",
+                    "url": "https://github.com/google/libphonenumber/archive/refs/tags/v9.0.45.tar.gz",
+                    "sha256": "8d852f586cf0288cc3fefae45301c9b97e50d6d4158882a021217ec9c344ab52",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 89344,
@@ -96,8 +96,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v36.2.tar.gz",
-                            "sha256": "7e7eaf580ec77f1a392ff1ab1013c13d3b04a6716f002f697f67f3c1113f0530",
+                            "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v37.0.tar.gz",
+                            "sha256": "4183b5142e70e8be782db7dcb63b97b6ae2e7583800d850c50d11d40ddf0f58f",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 3715,
@@ -148,8 +148,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kpkpass-26.08.3.tar.xz",
-                    "sha256": "8dc57d083b02d5f1777547ffee25b55c46b866969e5c11eddb2e82b1e0f151dc",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kpkpass-26.12.0.tar.xz",
+                    "sha256": "247785d7bb76b9155c926ed09c250d9e5fc2633e9508a5219384c719d481d1e8",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -175,8 +175,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v3.1.1.tar.gz",
-                    "sha256": "7286b1e6ade66fe82b7c8208b4595deeb55d6486b410834fdc65702f46650542",
+                    "url": "https://github.com/zxing-cpp/zxing-cpp/archive/v3.2.2.tar.gz",
+                    "sha256": "0eedf11b78ec465538c5b168b27fcfcdf702cf6b554e054c8127ceeb7f97f503",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 101246,
@@ -197,8 +197,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kitinerary-26.08.3.tar.xz",
-                    "sha256": "ec6361f0ade8f657e9e53494e0c58fb99a4711dbf5665b146894abe5692011c2",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kitinerary-26.12.0.tar.xz",
+                    "sha256": "fa4c716bcb6787105d6c541abbfee21b67260465b673853636e926899e8ab1f6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -221,8 +221,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kpublictransport-26.08.3.tar.xz",
-                    "sha256": "603ad9793eb63151ac08d0d32fc1a18bc9cb4a3d5c6d05e41fcf7dd073de47a7",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kpublictransport-26.12.0.tar.xz",
+                    "sha256": "6aed7d3384d588c6ea3382d8ba3652689f137a5e57d5293217e8002fd251d75b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -243,8 +243,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kopeninghours-26.08.3.tar.xz",
-                    "sha256": "0d785277e38bf37e1bed5d85749c48f7fc228a3f94b995236f4bf52db445241a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kopeninghours-26.12.0.tar.xz",
+                    "sha256": "ff5ccd7d19b525131baa5b905cf81e637123e291ff2d36e10cd29cf9ea779069",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -264,8 +264,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kosmindoormap-26.08.3.tar.xz",
-                    "sha256": "70f8453cee761778c2cd70a1de1899e797fe9947a616a3c66a2806d2a4e10711",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kosmindoormap-26.12.0.tar.xz",
+                    "sha256": "24fd619a242e1461cfabe55732a28ce74e4baa2efe5ed85ce0273459719ab1a8",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -285,8 +285,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/khealthcertificate-26.08.3.tar.xz",
-                    "sha256": "1d795c1d1fe5a294065e7d093f37fbe3d2059d65979c7aef04bf84ea1be61d7d",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/khealthcertificate-26.12.0.tar.xz",
+                    "sha256": "9c39381cfd57750ea351fac359765e3f27e7c3b66b3489187331b5782551e4ee",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -377,8 +377,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/itinerary-26.08.3.tar.xz",
-                    "sha256": "3e7a04b039f937b38e71fae0eba6fe574fe2854652236a933ee38c87196a7cc0",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/itinerary-26.12.0.tar.xz",
+                    "sha256": "1b0d7cdd74f6193b4680ad1484d8f12ea933e3d10f5ad74f6735ab8935b502c2",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
